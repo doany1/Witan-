@@ -1,5 +1,5 @@
 
-# 🛡️ Witan — Your Cybersecurity Mentor Bot
+# 🛡️ Witan : Your Cybersecurity Mentor Bot
 
 Witan is an AI-powered Discord bot designed to mentor, guide, and protect cybersecurity learners and communities.
 
